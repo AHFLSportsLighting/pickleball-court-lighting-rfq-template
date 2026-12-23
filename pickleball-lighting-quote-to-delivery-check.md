@@ -16,4 +16,4 @@ A quote includes two fixture groups with the same housing and different optics. 
 
 ## References
 
-Use the [delivery inspection checklist and record template](https://aihuafeili.com/pickleball-court-lights-delivery-inspection/) to document the shipment, and the [lighting electricity cost worksheet](https://aihuafeili.com/pickleball-court-lighting-electricity-cost/) to calculate kWh from the confirmed configuration and operating schedule.
+Use the [delivery inspection checklist and record template](https://ahflled.com/pickleball-court-lights-delivery-inspection/) to document the shipment, and the [lighting electricity cost worksheet](https://ahflled.com/pickleball-court-lighting-electricity-cost/) to calculate kWh from the confirmed configuration and operating schedule.
