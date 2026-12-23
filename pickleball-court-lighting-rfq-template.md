@@ -21,7 +21,7 @@ This reusable worksheet helps a venue team collect the site inputs a lighting de
 
 ## Fixture reference
 
-For a waterproof outdoor fixture reference to include in an RFQ, review the [AHFL-P9 pickleball court light](https://aihuafeili.com/product/ahfl-p9-waterproof-pickleball-court-light/). A project-specific layout still requires actual site dimensions, mounting positions, and voltage.
+For a waterproof outdoor fixture reference to include in an RFQ, review the [AHFL-P9 pickleball court light](https://ahflled.com/product/ahfl-p9-waterproof-pickleball-court-light/). A project-specific layout still requires actual site dimensions, mounting positions, and voltage.
 
 ## Scope note
 
