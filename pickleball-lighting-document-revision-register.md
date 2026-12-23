@@ -36,4 +36,4 @@ A fictional facility receives Layout Revision B while an aiming note still cites
 
 Ask another facility team member to retrieve the current layout, an equipment schedule and the associated instruction through the register. Record broken locations or unclear revisions as follow-up items. When a proposed change affects the recorded input, keep the request and response with the affected documents.
 
-The [AHFL handover document index](https://aihuafeili.com/pickleball-court-lighting-as-built-handover-record/) provides context for an owner document set. Use the complementary [change request form](https://aihuafeili.com/pickleball-court-lighting-change-request-form/) to record a proposed change, its review owner and closeout references.
+The [AHFL handover document index](https://ahflled.com/pickleball-court-lighting-as-built-handover-record/) provides context for an owner document set. Use the complementary [change request form](https://ahflled.com/pickleball-court-lighting-change-request-form/) to record a proposed change, its review owner and closeout references.
