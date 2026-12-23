@@ -15,4 +15,4 @@ Run this check over a representative booking period. Keep one row per lighting z
 
 In an illustrative example, bookings run from 18:00 to 21:00, while the court lights run from 17:45 to 21:20. Use 3 hours and 35 minutes for that scene, and record why the extra 35 minutes occurred.
 
-Transfer the reconciled hours to the [pickleball lighting electricity cost worksheet](https://aihuafeili.com/pickleball-court-lighting-electricity-cost/). If light-on time differs from the intended schedule, use the [court lighting controls guide](https://aihuafeili.com/pickleball-court-lighting-controls/) to identify which zone or operating scene to review with the facility team.
+Transfer the reconciled hours to the [pickleball lighting electricity cost worksheet](https://ahflled.com/pickleball-court-lighting-electricity-cost/). If light-on time differs from the intended schedule, use the [court lighting controls guide](https://ahflled.com/pickleball-court-lighting-controls/) to identify which zone or operating scene to review with the facility team.
